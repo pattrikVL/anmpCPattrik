@@ -7,6 +7,10 @@ android {
     namespace = "com.kuliah.pattestgit"
     compileSdk = 36
 
+    buildFeatures{
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.kuliah.pattestgit"
         minSdk = 24
